@@ -8,6 +8,12 @@ Capgemini and Donate to Educate are working in partnership to produce a site wit
 * Provide an umbrella service for all schools
     * Build a service which all schools can use to provide this functionality but by taking the load off the school.   
 
+## Technology stack
+* FE - React, TypeScript, SCSS, Vite
+* BE - TypeScript
+* IaC - Terraform
+* Automation - Selenium, Java
+
 ## Trello
 We use trello or organise tickets [Trello](https://trello.com/b/8yRTmZEv/donate-to-educate)
 
