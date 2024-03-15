@@ -1,9 +1,7 @@
 # Overview
 
 [![Frontend](https://github.com/CapgeminiInventUK/donate-to-educate-frontend/actions/workflows/deploy.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-frontend/actions/workflows/deploy.yml)
-
 [![Backend](https://github.com/CapgeminiInventUK/donate-to-educate-backend/actions/workflows/deploy.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-backend/actions/workflows/deploy.yml)
-
 [![Terraform](https://github.com/CapgeminiInventUK/donate-to-educate-terraform/actions/workflows/terraform.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-terraform/actions/workflows/terraform.yml)
 
 Capgemini and Donate to Educate are working in partnership to produce a site with a few aims.
