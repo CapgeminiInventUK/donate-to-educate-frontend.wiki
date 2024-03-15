@@ -1,5 +1,13 @@
 # Overview
 
+Capgemini and Donate to Educate are working in partnership to produce a site with a few aims.
+* Help alleviate education poverty
+    * Ensure kids have the items they need to be able to thrive within school
+* Help the environment
+    * Reusing existing items will reduce demand and help the environment
+* Provide an umbrella service for all schools
+    * Build a service which all schools can use to provide this functionality but by taking the load off the school.   
+
 ## Trello
 We use trello or organise tickets [Trello](https://trello.com/b/8yRTmZEv/donate-to-educate)
 
