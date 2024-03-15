@@ -1,8 +1,8 @@
 # Overview
 
-[![.github/workflows/deploy.yml](https://github.com/CapgeminiInventUK/donate-to-educate-frontend/actions/workflows/deploy.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-frontend/actions/workflows/deploy.yml)
+[![Frontend](https://github.com/CapgeminiInventUK/donate-to-educate-frontend/actions/workflows/deploy.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-frontend/actions/workflows/deploy.yml)
 
-[![.github/workflows/deploy.yml](https://github.com/CapgeminiInventUK/donate-to-educate-backend/actions/workflows/deploy.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-backend/actions/workflows/deploy.yml)
+[![Backend](https://github.com/CapgeminiInventUK/donate-to-educate-backend/actions/workflows/deploy.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-backend/actions/workflows/deploy.yml)
 
 [![Terraform](https://github.com/CapgeminiInventUK/donate-to-educate-terraform/actions/workflows/terraform.yml/badge.svg)](https://github.com/CapgeminiInventUK/donate-to-educate-terraform/actions/workflows/terraform.yml)
 
