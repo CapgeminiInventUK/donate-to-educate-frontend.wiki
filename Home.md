@@ -15,7 +15,7 @@ Capgemini and Donate to Educate are working in partnership to produce a site wit
 * Automation - Selenium, Java
 
 ## Trello
-We use trello or organise tickets [Trello](https://trello.com/b/8yRTmZEv/donate-to-educate)
+We use trello to organise tickets [Trello](https://trello.com/b/8yRTmZEv/donate-to-educate)
 
 ## Figma
 We use figma to create the designs [Figma](https://www.figma.com/file/CkrBbFX2QQqIv0jdjOd4IR/Donate-to-Educate-%2F-Prototype?node-id=7108%3A147763&mode=dev)
