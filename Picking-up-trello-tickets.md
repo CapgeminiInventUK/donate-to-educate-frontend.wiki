@@ -1,5 +1,3 @@
-# Picking up trello tickets
-
 ## Picking up bugs
 If you need any help let Ryan or Jake know.
 * Have a look through the high (preferable) and low priority bugs in trello
