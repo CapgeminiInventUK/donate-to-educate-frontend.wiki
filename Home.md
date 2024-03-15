@@ -10,7 +10,7 @@ Capgemini and Donate to Educate are working in partnership to produce a site wit
 
 ## Technology stack
 * FE - React, TypeScript, SCSS, Vite
-* BE - TypeScript
+* BE - TypeScript, MongoDB, AWS
 * IaC - Terraform
 * Automation - Selenium, Java
 
