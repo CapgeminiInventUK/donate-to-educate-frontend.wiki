@@ -6,3 +6,6 @@ We have the following repos within github:
 - [Terraform](https://github.com/CapgeminiInventUK/donate-to-educate-terraform)
 - [Automation](https://github.com/CapgeminiInventUK/donate-to-educate-automation)
 
+Site Urls:
+[Dev](https://develop.d15pp7lsn731dp.amplifyapp.com)
+[Prod](https://www.donatetoeducate.org.uk/)
