@@ -1,5 +1,12 @@
 # Overview
 
+## Trello
+We use trello or organise tickets [Trello](https://trello.com/b/8yRTmZEv/donate-to-educate)
+
+## Figma
+We use figma to create the designs [Figma](https://www.figma.com/file/CkrBbFX2QQqIv0jdjOd4IR/Donate-to-Educate-%2F-Prototype?node-id=7108%3A147763&mode=dev)
+
+## Repos
 We have the following repos within github:
 - [Frontend](https://github.com/CapgeminiInventUK/donate-to-educate-frontend)
 - [Backend](https://github.com/CapgeminiInventUK/donate-to-educate-backend)
