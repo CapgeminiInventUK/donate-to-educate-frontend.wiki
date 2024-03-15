@@ -1,5 +1,7 @@
 # Overview
 
+(https://github.com/github/docs/actions/workflows/deploy.yml/badge.svg?event=push)
+
 Capgemini and Donate to Educate are working in partnership to produce a site with a few aims.
 * Help alleviate education poverty
     * Ensure kids have the items they need to be able to thrive within school
