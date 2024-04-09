@@ -14,3 +14,4 @@ If there are changes within a repo you will need to deploy that repo. Do not tag
 ## Deploy terraform change
 - Run the prod pipeline for the main branch
 
+See: https://capgemini-my.sharepoint.com/:v:/p/ryan_b_smith/ETkGZE3efj9LvweOfMcf1DcB9i3kTxIXtZzvZPeUnwGPcw?referrer=Teams.TEAMS-ELECTRON&referrerScenario=MeetingChicletGetLink.view.view
